@@ -1,2 +1,3 @@
 # New-one
-This is my first 
+This is my first Respository
+Author -
